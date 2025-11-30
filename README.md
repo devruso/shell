@@ -45,7 +45,7 @@ direta com `python shell.py` demonstrará as chamadas `fork`/`exec`.
 1. Acesse a pasta do projeto:
 
 ```powershell
-cd C:\Users\jamil\Documents\programming\shell
+cd C:.\shell
 ```
 
 2. (Opcional) Criar e ativar ambiente virtual:
@@ -104,11 +104,6 @@ Relação com conceitos de sistemas operacionais
 ---------------------------------------------
 O código foi estruturado para evidenciar o fluxo de execução: leitura → parsing → criação de processo → execução de novo programa → espera. Essa sequência permite demonstrar, de forma prática, os conceitos de PCB, estados de processo, e a diferença entre chamadas ao sistema e funções de biblioteca.
 
-Limitações e extensões recomendadas
-----------------------------------
-- Redirecionamento (`>`, `<`), pipes (`|`) e controle de jobs (background/foreground) não estão implementados.
-- Para demonstrar `fork`/`exec` reproduzidamente, recomenda‑se executar o shell em ambiente Unix ou WSL.
-- Possíveis extensões: suporte a pipes, redirecionamento, histórico de comandos e autocompletar.
 
 Depuração e execução do binário
 -------------------------------
@@ -116,9 +111,6 @@ Depuração e execução do binário
 - Executável gerado em Windows: `dist\\minishell.exe`.
 - Se houver comportamento inesperado no executável, executar a partir de `cmd.exe` para visualizar mensagens de erro no console.
 
-Contribuição e uso acadêmico
-----------------------------
-Este projeto foi desenvolvido com finalidade educativa e pode ser utilizado como material de apoio em demonstrações sobre processos e chamadas ao sistema. Para contribuições, favor abrir uma issue descrevendo a proposta de alteração.
 
 ```
 .\shell_env\Scripts\Activate.ps1
